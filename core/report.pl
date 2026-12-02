@@ -51,6 +51,9 @@ for($i=0;$i<=$#dlog;$i++){
   $tflog[$i] =~ s/\n/\n\<br\>/g;
   if($tflog[$i] =~ m/1337false/i){$color="red";}else{$color="green";}
   $tflog[$i]  =~ s/1337false//g;
+  $tflog[$i]  =~ s/&/&amp;/g;
+  $tflog[$i]  =~ s/</&lt;/g;
+  $tflog[$i]  =~ s/>/&gt;/g;
   if ($can_regexp) {
     $tflog[$i]  =~ s( ($RE{URI}{HTTP}) ) (<a href="$1" target="_blank" style="color:inherit">$1</a>)gx ;
   }

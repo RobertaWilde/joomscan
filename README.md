@@ -107,6 +107,29 @@ or<br>
 Update Joomscan...<br>
 ```perl joomscan.pl --update```<br><br>
 
+# CVE VERSION-RANGE MAPPING
+
+Component and Joomla-core versions are matched against the range database in
+`exploit/db/cve_map.txt`. Each match includes a confidence score and an
+auditable basis showing the affected range, the detected version and every
+boundary comparison. Fixed versions are exclusive by default, so a release
+listed as `Fixed in 8.9.5` does not match `8.9.5`.
+
+The existing text and HTML reports are unchanged; mapping details are appended
+to the normal component/core sections.
+
+Confidence is `high` for a range with both lower and fixed boundaries,
+`medium` when only the fixed boundary is known, and `low` for legacy or
+single-version records.
+
+You can query the same engine without scanning a target:
+
+```perl cve_mapper.pl --component com_rpl --version 8.9.2```
+
+Add `--json` for machine-readable output or `--all` to include rejected range
+comparisons. The map format is documented at the top of
+`exploit/db/cve_map.txt`.
+
 
 # OWASP PAGE
 

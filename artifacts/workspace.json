@@ -1,0 +1,17 @@
+{
+  "root": "/home/dev/feedback/uid63758",
+  "B": "/home/dev/feedback/uid63758",
+  "sha": "d1b04de285ea3965c130c155e8d96b263012cb36",
+  "wslDistro": "Ubuntu-26.04",
+  "source": {
+    "owner": "OWASP",
+    "repo": "joomscan",
+    "sha": "d1b04de285ea3965c130c155e8d96b263012cb36"
+  },
+  "fork": {
+    "owner": "RobertaWilde",
+    "repo": "joomscan",
+    "cloneUrl": "https://github.com/RobertaWilde/joomscan.git"
+  },
+  "at": "2026-12-02T16:01:38.318Z"
+}

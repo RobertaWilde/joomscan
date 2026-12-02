@@ -1,3 +1,10 @@
+Unreleased
+============
+* Added version-range to CVE mapping for core and components
+* Added per-CVE confidence plus version-comparison/source evidence
+* Added standalone `cve_mapper.pl` query tool (text and JSON)
+* Mapping output is included in the existing text and HTML reports
+
 OWASP JoomScan 0.0.7 [Self Challenge]
 ============
 * com_joomanager exploiter removed
